@@ -1,6 +1,17 @@
 # Korbboon Sathirakul
 
-Engineer in Tokyo. At work I build finance automation with the accountants who use it, from the first requirement to rollout, training and support. On my own time I build AI tools that show where an answer came from, leave the important decision to a person, and report what failed next to what worked.
+Hi, I'm Korbboon, an engineer in Tokyo. I started in chemical engineering and data science, and I now build AI tools that people use in their daily work.
+
+At work I build finance automation at a pharmaceutical company with the accountants who use it: AI classification, invoice OCR, API integration and RPA, from the first requirement to rollout and training.
+
+Before that I studied chemical system engineering at the University of Tokyo (M.Eng., 2026). My research combined kinetic models and machine learning to predict glycosylation in antibody drugs. Alongside my studies I did long machine learning internships at startups, and research work in consulting and investing:
+
+- **Natural language processing:** a sentiment model for medical business meetings with BERT and RoBERTa. I led a team of three interns, and the work led to a patent filing.
+- **Materials informatics:** generative models that design new molecules, and a solubility prediction model.
+- **Knowledge graphs:** a pipeline that turns documents into a knowledge graph, and graph neural networks for property prediction.
+- **Strategy and investing:** research work at a strategy consulting firm and a venture capital firm.
+
+I'm also studying for an M.S. in Data Science at The University of Texas at Austin, part-time online. On my own time I build AI tools that show where an answer came from, leave the important decision to a person, and report what failed next to what worked.
 
 Languages: Japanese (JLPT N1), English (TOEFL iBT 104), Thai (native)
 
@@ -51,11 +62,5 @@ Notebooks from my student years, when I worked on machine learning for chemistry
 - [Life cycle impact from molecular structure](https://github.com/KorbHub/Lifecycle-Prediction-UsingMachine-learning-)
 - [Bioisostere prediction with deep learning](https://github.com/KorbHub/Bioisostere-prediction-using-deep-learning)
 - [Single-cell and spatial biology analysis](https://github.com/KorbHub/Single-cell-analysis-)
-
-## Background
-
-- Machine learning internships: NLP sentiment analysis (I led a team of three interns), knowledge graphs and graph neural networks, and generative models for molecules
-- M.Eng. in Chemical System Engineering, The University of Tokyo (2026): kinetic models and machine learning to predict glycosylation in antibody drugs
-- M.S. in Data Science, The University of Texas at Austin, part-time online, in progress
 
 Say hello: superkorb2559@gmail.com
