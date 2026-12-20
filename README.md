@@ -34,11 +34,30 @@ The first version won the Best Data Application Award at the University of Tokyo
 
 It runs offline today. No live model has been scored on it yet, and the food data still needs an expert's check.
 
-## In development (private for now)
+## In development
 
-**Hikitsugi (引継ぎ)**, since October 2026. Turns a small-business owner's files into a handover dossier where every number and every step opens the page, photo or video moment it came from. On a blind fictional company it got 49 of 50 account figures, 13 of 13 contract terms and 9 of 11 video steps right, and 0 of 20 hidden prompt-injection attacks succeeded. All data is synthetic, and no language model is connected yet.
+Both repositories are private while I finish them, so there are no links yet.
 
-**Afterpage Scene Lab**, since December 2026. Turns a web-novel chapter into a storyboard the writer approves shot by shot. Schema-validated Claude outputs, consent enforced on the server, 197 backend tests.
+### Hikitsugi (引継ぎ): handover dossiers for small-business succession, since Oct 2026
+
+Half of Japan's small companies have no successor. When one is sold, the buyer gets a sales document they cannot check, and how the work is actually done walks out with the owner. Hikitsugi turns an owner's files — scans, spreadsheets, video of the work itself — into a dossier where every number and every step opens the page, photo or video moment it came from.
+
+- A model may suggest a fact. Code checks the quote against the source, a reviewer approves it, and the deal stage decides who may see it
+- Every model call goes through one gateway with budgets, per-user limits, retry and vendor fallback: 1,000 of 1,000 requests answered in a load test against a vendor failing a fifth of calls
+- Twenty prompt-injection attacks hidden in the files: 0 succeed against this design, 20 of 20 against one that trusts the model
+- Scored on a company written and held back until after the last round of fixes: 49 of 50 account figures, 13 of 13 contract terms, 9 of 11 steps named right from video
+
+All the data is synthetic, and no language model is connected yet: the default "model" is a set of offline rules, which is why naming a step by its purpose is still the weakest part.
+
+### Afterpage Scene Lab: a web novel to a storyboard, since Dec 2026
+
+A writer pastes a chapter. Scene Lab picks out the strongest moments, drafts the facts that must not change, proposes a storyboard, and checks every shot against those facts. The writer approves each shot, in Thai, English or Japanese.
+
+- Nothing is generated for a shot unless the writer approved that exact version. Change one fact and only the shots that depend on it reopen
+- Every model call returns schema-validated output with one repair attempt, versioned prompts, recorded answers that replay without spending, and a cost ledger
+- The server refuses any model call without a consent record; 197 backend tests, 56 page checks and 75 pipeline checks run in CI
+
+The image and video pipeline has only been run dry so far.
 
 ## Skills
 
@@ -57,10 +76,10 @@ It runs offline today. No live model has been scored on it yet, and the food dat
 
 ## Earlier work
 
-Notebooks from my student years, when I worked on machine learning for chemistry and biology.
+Projects from my undergraduate years, on machine learning for chemistry and biology. Each one now has a README that says what the data was, what the method was, and where the limits are.
 
-- [Life cycle impact from molecular structure](https://github.com/KorbHub/Lifecycle-Prediction-UsingMachine-learning-)
-- [Bioisostere prediction with deep learning](https://github.com/KorbHub/Bioisostere-prediction-using-deep-learning)
-- [Single-cell and spatial biology analysis](https://github.com/KorbHub/Single-cell-analysis-)
+- [**Life cycle impact from molecular structure**](https://github.com/KorbHub/Lifecycle-Prediction-UsingMachine-learning-) — a full life cycle assessment takes weeks per compound, so a chemist choosing a solvent rarely has one. Molecular descriptors, PCA, and three model families compared.
+- [**Bioisostere prediction with deep learning**](https://github.com/KorbHub/Bioisostere-prediction-using-deep-learning) — which chemical groups can stand in for each other in a drug molecule. RDKit descriptors and a multi-label network trained on known replacements from ChEMBL.
+- [**Single-cell and spatial analysis**](https://github.com/KorbHub/Single-cell-analysis-) — finding cell populations and mapping them back onto the tissue they came from. Scanpy on a 10x Visium sample, and a PyTorch autoencoder on CITE-seq cells.
 
 Say hello: superkorb2559@gmail.com
