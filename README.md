@@ -6,7 +6,7 @@ At work I build finance automation at a pharmaceutical company with the accounta
 
 Before that I studied chemical system engineering at the University of Tokyo (M.Eng., 2026). My research combined kinetic models and machine learning to predict glycosylation in antibody drugs. Alongside my studies I did long machine learning internships at startups, and research work in consulting and investing:
 
-- **Natural language processing:** a sentiment model for medical business meetings with BERT and RoBERTa. I led a team of three interns, and the work led to a patent filing.
+- **Natural language processing:** a sentiment model for medical business meetings with BERT and RoBERTa. With team of three interns, and the work led to a patent filing.
 - **Materials informatics:** generative models that design new molecules, and a solubility prediction model.
 - **Knowledge graphs:** a pipeline that turns documents into a knowledge graph, and graph neural networks for property prediction.
 - **Strategy and investing:** research work at a strategy consulting firm and a venture capital firm.
