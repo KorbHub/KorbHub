@@ -4,16 +4,6 @@ Engineer in Tokyo. At work I build finance automation with the accountants who u
 
 Languages: Japanese (JLPT N1), English (TOEFL iBT 104), Thai (native)
 
-## What I do now
-
-**Finance automation at a pharmaceutical company**, since 2025
-
-- Deliver automation end to end with the accountants who use it: requirements, build, rollout, user training and maintenance
-- An AI classifier that sorts capital from operating expenditure, and an OCR pipeline for invoices
-- An API prototype that creates journal entries and reconciliation records from source-system data
-- Brought automation tools built by outside consultants in-house, working with global IT and the vendors
-- RPA tools, and technical support for finance and procurement teams on Databricks and agentic automation
-
 ## Start here: [Smart Menu](https://github.com/KorbHub/Smart-Menu-APP)
 
 [![ci](https://github.com/KorbHub/Smart-Menu-APP/actions/workflows/ci.yml/badge.svg)](https://github.com/KorbHub/Smart-Menu-APP/actions/workflows/ci.yml)
