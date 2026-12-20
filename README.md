@@ -1,8 +1,8 @@
 # Korbboon Sathirakul
 
-Hi, I'm Korbboon, an engineer in Tokyo. I started in chemical engineering and data science, and I now build AI tools that people use in their daily work.
+Hi, I'm Korbboon, an engineer in Tokyo. I started in chemical engineering and data science, and I now build AI tools that drive real business impact in a global company.
 
-At work I build finance automation at a pharmaceutical company with the accountants who use it: AI classification, invoice OCR, API integration and RPA, from the first requirement to rollout and training.
+At work I build various automation at a pharmaceutical company with various business stakeholders.
 
 Before that I studied chemical system engineering at the University of Tokyo (M.Eng., 2026). My research combined kinetic models and machine learning to predict glycosylation in antibody drugs. Alongside my studies I did long machine learning internships at startups, and research work in consulting and investing:
 
